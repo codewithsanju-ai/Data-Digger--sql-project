@@ -298,7 +298,7 @@ flowchart TD
 Customer-Order-Management/
 │
 ├── README.md
-└── order_management.sql
+└── Data Digger.sql
 ```
 
 ## 👨‍💻 Author
