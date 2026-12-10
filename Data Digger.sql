@@ -139,10 +139,14 @@ FROM   Products
 WHERE  Price BETWEEN 500 AND 2000;
 
 -- Aggregate: highest and lowest price
-SELECT
-    MAX(Price) AS Highest_Price,
-    MIN(Price) AS Lowest_Price
-FROM Products;
+SELECT ProductName,price 
+FROM products
+WHERE price = (SELECT MAX(price) FROM products);
+
+SELECT ProductName,price 
+FROM products
+WHERE price = (SELECT MIN(price) FROM products);
+
 
 
 /* --------------------------------------------------------------------------
